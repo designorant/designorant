@@ -143,16 +143,16 @@
 
 <div class="hero-container">
   <div class="hero-content">
-    <div class="label">Latest Open Source Tool</div>
+    <div class="label">For Digital Nomads</div>
     <div class="title">gl-esim-autoswitch</div>
-    <div class="subtitle">eSIM auto-switching for GL.iNet routers</div>
+    <div class="subtitle">Local eSIM rates, switched automatically</div>
     <div class="pattern-row">
       <div class="square"></div>
       <div class="square active"></div>
       <div class="square"></div>
       <div class="square"></div>
     </div>
-    <a href="https://github.com/designorant/gl-esim-autoswitch" class="cta">Check it out</a>
+    <a href="https://github.com/designorant/gl-esim-autoswitch" class="cta">Follow the build</a>
   </div>
 </div>
 

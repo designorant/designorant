@@ -149,9 +149,9 @@
 
 <div class="hero-container">
   <div class="hero-content">
-    <div class="label">Open Source Tool</div>
+    <div class="label">For Claude Code Power Users</div>
     <div class="title">ccblocks</div>
-    <div class="subtitle">Claude Code Session Optimiser</div>
+    <div class="subtitle">Fit Claude’s 5-hour limits to your working day</div>
     <div class="pattern-row">
       <div class="square opacity-3"></div>
       <div class="square opacity-5"></div>
@@ -161,7 +161,7 @@
       <div class="square opacity-5"></div>
       <div class="square opacity-3"></div>
     </div>
-    <a href="https://github.com/designorant/ccblocks" class="cta">Check it out</a>
+    <a href="https://github.com/designorant/ccblocks" class="cta">See how it works</a>
   </div>
 </div>
 
